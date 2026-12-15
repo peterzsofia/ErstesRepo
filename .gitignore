@@ -387,4 +387,8 @@ $RECYCLE.BIN/
 # Windows shortcuts
 *.lnk
 
+#Prüfen ob es funktioniert
+
+Geheimnis.csv
+
 # End of https://www.toptal.com/developers/gitignore/api/python,intellij,windows,pycharm
